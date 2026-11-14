@@ -45,3 +45,4 @@ next-env.d.ts
 playwright-report/
 test-results/
 tests_verbose_output.txt
+deploy.zip

@@ -16,7 +16,8 @@
     "audit:security": "node scripts/audit-security.mjs",
     "audit:dependencies": "npm audit",
     "audit:test": "vitest run && playwright test",
-    "audit:full": "node scripts/run-full-audit.mjs"
+    "audit:full": "node scripts/run-full-audit.mjs",
+    "package:cpanel": "node scripts/prepare-cpanel-deploy.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
