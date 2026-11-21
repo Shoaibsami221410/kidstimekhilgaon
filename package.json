@@ -20,7 +20,7 @@
     "package:cpanel": "node scripts/prepare-cpanel-deploy.mjs"
   },
   "dependencies": {
-    "@base-ui/react": "^1.5.0",
+    "@base-ui/react": "^1.9.0",
     "@hookform/resolvers": "^5.4.0",
     "@radix-ui/react-avatar": "^1.1.12",
     "@radix-ui/react-label": "^2.1.9",
