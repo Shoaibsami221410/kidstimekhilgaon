@@ -222,7 +222,6 @@ export default function WebsiteLogoPage() {
                 alt="Logo Footer Preview"
                 className="h-14 w-auto object-contain object-left"
               />
-              <p className="text-sky-400 text-xs">A brand of Light of Hope Ltd.</p>
             </div>
           </div>
         </CardContent>

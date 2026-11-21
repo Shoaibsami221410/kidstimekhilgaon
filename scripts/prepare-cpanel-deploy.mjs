@@ -14,10 +14,8 @@ console.log('====================================================');
 console.log('   KIDSTIME KHILGAON - CPANEL DEPLOYMENT PACKAGER');
 console.log('====================================================');
 
-if (!fs.existsSync(standaloneDir)) {
-  console.log('[*] Standalone build not found. Running "npm run build"...');
-  execSync('npm run build', { stdio: 'inherit' });
-}
+console.log('[*] Running fresh production build ("npm run build")...');
+execSync('npm run build', { stdio: 'inherit' });
 
 console.log('[1/3] Copying static assets to standalone directory...');
 if (fs.existsSync(staticDir)) {

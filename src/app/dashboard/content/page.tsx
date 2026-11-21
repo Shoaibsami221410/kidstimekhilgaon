@@ -55,7 +55,7 @@ export default function ContentManagementPage() {
         title: 'About Kids Time',
         title_color: "#dc2626",
         title_font: "Inter",
-        description: 'Kids Time, launched in 2017 by Light of Hope Ltd., aims to boost children\'s creativity and prepare them as future leaders through engaging courses.',
+        description: 'Kids Time, launched in 2017, aims to boost children\'s creativity and prepare them as future leaders through engaging courses.',
         description_color: "#475569",
         description_font: "Inter",
         video_url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
